@@ -1,0 +1,14 @@
+**/.venv/
+**/__pycache__/
+*.pyc
+**/data/
+**/outputs/
+**/*.pth
+**/*.safetensors
+**/*.ply
+**/*.tar.gz
+**/*.zip
+**/2dgs/
+**/threestudio/
+**/.cache/
+D:/lerobot_cache/

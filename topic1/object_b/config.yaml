@@ -1,0 +1,14 @@
+prompt: "a ceramic teapot with floral pattern"
+tag: a_ceramic_teapot_with_floral_pattern
+
+sd_model: stabilityai/stable-diffusion-2-1-base
+gpu: "0"
+
+train:
+  config: configs/dreamfusion-sd.yaml
+  max_steps: 10000
+  resolution: 64
+
+export:
+  config: configs/dreamfusion-sd.yaml
+  trial_dir: outputs/dreamfusion-sd/a_ceramic_teapot_with_floral_pattern@20260602-004236

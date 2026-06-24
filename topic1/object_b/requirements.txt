@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision>=0.15
+PyYAML>=6.0
+huggingface_hub>=0.20.0
+transformers>=4.36.0
+diffusers>=0.25.0
+lightning>=2.0
+trimesh>=4.0
+einops>=0.7.0

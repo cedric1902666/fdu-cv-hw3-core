@@ -1,0 +1,20 @@
+data_dir: data
+images_subdir: images
+sparse_subdir: sparse/0
+undistorted_subdir: undistorted
+output_dir: output
+
+colmap:
+  camera_model: OPENCV
+  single_camera: true
+
+train:
+  iterations: 30000
+  checkpoint_iterations: [7000, 15000, 30000]
+  sh_degree: 3
+  data_device: cuda
+
+render:
+  skip_mesh: true
+  skip_test: true
+  render_trajectory: true
